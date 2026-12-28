@@ -1,9 +1,3 @@
-"""ADSDS, 2-апта бойынша оқу үлгісі
-
-ЖИ көмегімен жасалған оқу үлгісі, жеке тапсыруға арналған іске асыруды студент өзі жазады
-Іске қосу: python Week_02/practice_02.py
-"""
-
 from collections import deque
 import platform
 from statistics import median

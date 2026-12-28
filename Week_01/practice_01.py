@@ -1,9 +1,3 @@
-"""ADSDS, 1-апта. Практикалық жұмыс №1 бойынша оқу үлгісі.
-
-ЖИ көмегімен жасалған үлгі. Жеке тапсырудағы функцияларды студент өзі жазады.
-Іске қосу: python Week_01/practice_01.py
-"""
-
 import platform
 from timeit import repeat
 import tracemalloc
